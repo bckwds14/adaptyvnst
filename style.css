@@ -1,0 +1,45 @@
+.product-card{
+    display: flex;
+    gap: 20px;
+    width: 500px;
+}
+button:hover{
+color: aqua;
+box-shadow: aqua;
+}
+.product-image{
+    object-fit: cover;
+    width:200px;
+}
+body{
+    /* display: flex; */
+    /* justify-content:center ;
+    align-items: center; */
+    /* height: 100vh; */
+    /* gap: 10px; */
+    flex-wrap: wrap;
+    /* display: grid;
+    grid-template-columns: repeat(2, 1fr); */
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+@media (max-width: 600px) {
+    body .product-card{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .product-image{
+        width: 100%;
+        height: auto;
+        gap: 10px;
+    }
+    .opys{
+        display: none;
+    }
+        button:hover{
+        color: rgb(0, 255, 42);
+    }
+}
